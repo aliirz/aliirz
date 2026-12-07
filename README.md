@@ -46,11 +46,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [ESLint is staying in JavaScript, so I timed the JavaScript fixes](https://aliirz.com/eslint-stays-in-javascript)
 - [Running ty 1.0 on DSPy: 0.27 seconds and one renamed rule](https://aliirz.com/ty-1-0-on-dspy)
 - [Slow reclaim in a cgroup clamps its TCP windows](https://aliirz.com/slow-reclaim-clamps-tcp-windows)
 - [The lattice rumor sent me to ssl_groups](https://aliirz.com/the-lattice-rumor-sent-me-to-ssl-groups)
 - [Plant a bug before the reviewer sees the diff](https://aliirz.com/plant-a-bug-before-the-review)
-- [Six things people hand-build around LLM calls that DSPy already does](https://aliirz.com/its-not-sabotage-its-a-catapult)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](http://aliirz.com)
