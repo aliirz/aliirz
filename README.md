@@ -46,11 +46,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Full circle back to a coding agent whose only tool is bash](https://aliirz.com/full-circle-back-to-a-coding-agent-whose-only-tool-is-bash)
 - [The repo bundle that was too big for my build loop](https://aliirz.com/the-repo-bundle-that-was-too-big-for-my-build-loop)
 - [The first live run of my build loop crashed in two seconds](https://aliirz.com/the-first-live-run-of-my-build-loop)
 - [The 5-minute ghost in my build loop](https://aliirz.com/the-5-minute-ghost-in-my-build-loop)
 - [Four ways I tried to cheat Anneal, Google’s new Rust verifier](https://aliirz.com/four-ways-i-tried-to-cheat-anneal)
-- [ESLint is staying in JavaScript, so I timed the JavaScript fixes](https://aliirz.com/eslint-stays-in-javascript)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](http://aliirz.com)
